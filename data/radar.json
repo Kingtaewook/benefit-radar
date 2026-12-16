@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17T07:09:56+09:00",
- "updated_at_kr": "2026-12-17 07:09",
+ "updated_at": "2026-12-17T07:14:50+09:00",
+ "updated_at_kr": "2026-12-17 07:14",
  "generated_date": "2026-12-17",
  "profile": {
   "birth_year": 1996,
@@ -159,7 +159,7 @@
    "type": "배송형",
    "deadline": "2026-12-21",
    "url": "https://www.reviewplace.co.kr/pr/?id=327054",
-   "applicants": 1214,
+   "applicants": 1215,
    "capacity": 10,
    "kind": "체험단",
    "category": "생활용품",
@@ -205,7 +205,7 @@
    "type": "배송형",
    "deadline": "2026-12-21",
    "url": "https://www.reviewplace.co.kr/pr/?id=327022",
-   "applicants": 25,
+   "applicants": 27,
    "capacity": 10,
    "kind": "체험단",
    "category": "IT·가전",
