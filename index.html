@@ -132,7 +132,7 @@ const state = {tab:'all', cat:'', q:'', sort:'deadline', data:null, items:[]};
 
 function ddayLabel(it){
   if (it.dday === null || it.dday === undefined){
-    if (it.kind === '지원금' && it.status === '마감') return ['마감', 'none'];
+    if (it.kind === '지원금' && (it.status === '마감' || it.type === '마감')) return ['마감', 'none'];
     return ['상시', 'none'];
   }
   if (it.dday < 0) return ['마감', 'none'];
