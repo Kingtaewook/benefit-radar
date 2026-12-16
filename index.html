@@ -131,7 +131,10 @@
 const state = {tab:'all', cat:'', q:'', sort:'deadline', data:null, items:[]};
 
 function ddayLabel(it){
-  if (it.dday === null || it.dday === undefined) return ['상시', 'none'];
+  if (it.dday === null || it.dday === undefined){
+    if (it.kind === '지원금' && it.status === '마감') return ['마감', 'none'];
+    return ['상시', 'none'];
+  }
   if (it.dday < 0) return ['마감', 'none'];
   if (it.dday === 0) return ['오늘 마감', 'soon'];
   if (it.dday <= 3) return ['D-' + it.dday, 'soon'];
@@ -153,7 +156,6 @@ function card(it){
   if (it.place) meta.push(it.place);
   if (it.applicants) meta.push('신청 ' + it.applicants + (it.capacity ? ' / ' + it.capacity + '명' : ''));
   if (it.deadline) meta.push('마감 ' + it.deadline.slice(5).replace('-', '/'));
-  else if (it.type && it.kind === '지원금') meta.push(it.type);
 
   return `<article class="card">
     <div class="row1">
