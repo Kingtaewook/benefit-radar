@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-20T10:17:24+09:00",
- "updated_at_kr": "2026-12-20 10:17",
- "generated_date": "2026-12-20",
+ "updated_at": "2026-12-21T10:27:55+09:00",
+ "updated_at_kr": "2026-12-21 10:27",
+ "generated_date": "2026-12-21",
  "profile": {
   "birth_year": 1996,
   "age": 30,
@@ -24,21 +24,21 @@
    "name": "리뷰플레이스",
    "kind": "체험단",
    "url": "https://www.reviewplace.co.kr/pr/?ct1=제품&ct2=디지털",
-   "count": 74,
+   "count": 79,
    "ok": true
   },
   {
    "name": "모두의체험단",
    "kind": "체험단",
    "url": "https://modan.kr/campaigns?category=delivery",
-   "count": 11,
+   "count": 12,
    "ok": true
   },
   {
    "name": "리뷰노트",
    "kind": "체험단",
    "url": "https://www.reviewnote.co.kr/campaigns",
-   "count": 1,
+   "count": 3,
    "ok": true
   },
   {
@@ -51,13 +51,13 @@
  ],
  "errors": [],
  "stats": {
-  "total": 66,
-  "체험단": 26,
+  "total": 72,
+  "체험단": 32,
   "지원금": 40,
-  "IT·가전": 15,
-  "생활용품": 11,
-  "dday3": 15,
-  "filtered_out": 92
+  "IT·가전": 19,
+  "생활용품": 13,
+  "dday3": 19,
+  "filtered_out": 94
  },
  "items": [
   {
@@ -65,43 +65,13 @@
    "title": "[릴스/스스] 민트다 디퓨저",
    "offer": "민트다 디퓨저 (향 5종 중 택 1 )* 1개 (구매수량)",
    "type": "배송형",
-   "deadline": "2026-12-20",
+   "deadline": "2026-12-21",
    "url": "https://www.reviewplace.co.kr/pr/?id=327588",
-   "applicants": 27,
+   "applicants": 37,
    "capacity": 1,
    "kind": "체험단",
    "category": "생활용품",
    "id": "민트다디퓨저향5종중택11개구매수량-리뷰플레이스",
-   "dday": 0,
-   "status": "오늘 마감"
-  },
-  {
-   "source": "리뷰플레이스",
-   "title": "[릴스] 여성 자취 필수템은 프레시패밀리 고체탈취제",
-   "offer": "(5만원상당) 프레시패밀리 고체 탈취제 2개",
-   "type": "배송형",
-   "deadline": "2026-12-20",
-   "url": "https://www.reviewplace.co.kr/pr/?id=327699",
-   "applicants": 106,
-   "capacity": 25,
-   "kind": "체험단",
-   "category": "생활용품",
-   "id": "5만원상당프레시패밀리고체탈취제2개-리뷰플레이스",
-   "dday": 0,
-   "status": "오늘 마감"
-  },
-  {
-   "source": "리뷰플레이스",
-   "title": "[쿠팡/블로그/당일구매] 마이디어 멀티쿠커 34L 3in1 전자레인지!",
-   "offer": "마이디어 멀티쿠커 34L 3in1 전자레인지 블랙 MMO34AX-TCSBBL * 1개(구매수량)",
-   "type": "배송형",
-   "deadline": "2026-12-20",
-   "url": "https://www.reviewplace.co.kr/pr/?id=327839",
-   "applicants": 526,
-   "capacity": 20,
-   "kind": "체험단",
-   "category": "IT·가전",
-   "id": "마이디어멀티쿠커34l3in1전자레인지블랙mmo34axtcsbbl-리뷰플레이스",
    "dday": 0,
    "status": "오늘 마감"
   },
@@ -113,13 +83,13 @@
    "type": "배송형",
    "deadline": "2026-12-21",
    "url": "https://www.assaview.co.kr/campaign.php?cp_id=1797225859253",
-   "applicants": 8,
+   "applicants": 9,
    "capacity": 2,
    "kind": "체험단",
    "category": "IT·가전",
    "id": "23000원상당퐁도프라임클리어아이폰맥세이프케이스-아싸뷰",
-   "dday": 1,
-   "status": "모집중"
+   "dday": 0,
+   "status": "오늘 마감"
   },
   {
    "source": "리뷰플레이스",
@@ -128,13 +98,44 @@
    "type": "배송형",
    "deadline": "2026-12-21",
    "url": "https://www.reviewplace.co.kr/pr/?id=327022",
-   "applicants": 37,
+   "applicants": 41,
    "capacity": 10,
    "kind": "체험단",
    "category": "IT·가전",
    "id": "마샬강화유리스피커스탠드ska280액톤sks370스탠모어-리뷰플레이스",
-   "dday": 1,
-   "status": "모집중"
+   "dday": 0,
+   "status": "오늘 마감"
+  },
+  {
+   "source": "리뷰플레이스",
+   "title": "[쿠팡/블로그/당일구매] 마이디어 멀티쿠커 34L 3in1 전자레인지♥",
+   "offer": "마이디어 멀티쿠커 34L 3in1 전자레인지 블랙 MMO34AX-TCSBBL * 1개(구매수량)",
+   "type": "배송형",
+   "deadline": "2026-12-21",
+   "url": "https://www.reviewplace.co.kr/pr/?id=327863",
+   "applicants": 154,
+   "capacity": 20,
+   "kind": "체험단",
+   "category": "IT·가전",
+   "id": "마이디어멀티쿠커34l3in1전자레인지블랙mmo34axtcsbbl-리뷰플레이스",
+   "dday": 0,
+   "status": "오늘 마감"
+  },
+  {
+   "source": "아싸뷰",
+   "cat_hint": "IT·가전",
+   "title": "안산 배달도시락 블로거 모집합니다 (안산거주자만 지원부탁드려요)",
+   "offer": "[8,000원 상당] 발열도시락",
+   "type": "배송형",
+   "deadline": "2026-12-21",
+   "url": "https://www.assaview.co.kr/campaign.php?cp_id=1788078497",
+   "applicants": 13,
+   "capacity": 10,
+   "kind": "체험단",
+   "category": "생활용품",
+   "id": "8000원상당발열도시락-아싸뷰",
+   "dday": 0,
+   "status": "오늘 마감"
   },
   {
    "source": "아싸뷰",
@@ -149,8 +150,8 @@
    "kind": "체험단",
    "category": "IT·가전",
    "id": "짱구는못말려삼성갤럭시테마-아싸뷰",
-   "dday": 1,
-   "status": "모집중"
+   "dday": 0,
+   "status": "오늘 마감"
   },
   {
    "source": "리뷰플레이스",
@@ -159,12 +160,12 @@
    "type": "배송형",
    "deadline": "2026-12-22",
    "url": "https://www.reviewplace.co.kr/pr/?id=327437",
-   "applicants": 118,
+   "applicants": 126,
    "capacity": 10,
    "kind": "체험단",
    "category": "생활용품",
    "id": "63000원상당킴블레이드컬러사각날발수코팅와이퍼운전석조수석별-리뷰플레이스",
-   "dday": 2,
+   "dday": 1,
    "status": "모집중"
   },
   {
@@ -174,12 +175,12 @@
    "type": "배송형",
    "deadline": "2026-12-22",
    "url": "https://www.reviewplace.co.kr/pr/?id=327435",
-   "applicants": 453,
+   "applicants": 578,
    "capacity": 10,
    "kind": "체험단",
    "category": "생활용품",
    "id": "소형80매대형20대소형용파우치대형용파우치15200원상당-리뷰플레이스",
-   "dday": 2,
+   "dday": 1,
    "status": "모집중"
   },
   {
@@ -189,12 +190,12 @@
    "type": "배송형",
    "deadline": "2026-12-22",
    "url": "https://www.reviewplace.co.kr/pr/?id=327032",
-   "applicants": 814,
+   "applicants": 868,
    "capacity": 5,
    "kind": "체험단",
    "category": "IT·가전",
    "id": "lwc4101개-리뷰플레이스",
-   "dday": 2,
+   "dday": 1,
    "status": "모집중"
   },
   {
@@ -204,12 +205,12 @@
    "type": "배송형",
    "deadline": "2026-12-22",
    "url": "https://www.reviewplace.co.kr/pr/?id=327028",
-   "applicants": 888,
+   "applicants": 980,
    "capacity": 5,
    "kind": "체험단",
    "category": "IT·가전",
    "id": "lwc6101개-리뷰플레이스",
-   "dday": 2,
+   "dday": 1,
    "status": "모집중"
   },
   {
@@ -224,7 +225,22 @@
    "kind": "체험단",
    "category": "IT·가전",
    "id": "아이시갤럭시맥세이프천연소가죽케이스힌지보호액정보호일체형갤럭시z플-리뷰플레이스",
-   "dday": 2,
+   "dday": 1,
+   "status": "모집중"
+  },
+  {
+   "source": "리뷰플레이스",
+   "title": "[인스타/릴스] 티나인랩 티니피코 드라이기 라일락 퍼플 에디션!",
+   "offer": "티나인랩 티니피코 드라이기 * 1개",
+   "type": "배송형",
+   "deadline": "2026-12-22",
+   "url": "https://www.reviewplace.co.kr/pr/?id=327411",
+   "applicants": 198,
+   "capacity": 10,
+   "kind": "체험단",
+   "category": "IT·가전",
+   "id": "티나인랩티니피코드라이기1개-리뷰플레이스",
+   "dday": 1,
    "status": "모집중"
   },
   {
@@ -240,6 +256,21 @@
    "kind": "체험단",
    "category": "생활용품",
    "id": "20세트배송비포함4890원-아싸뷰",
+   "dday": 1,
+   "status": "모집중"
+  },
+  {
+   "source": "리뷰플레이스",
+   "title": "[스스/블로그] 무선 충전식 LED 작업등",
+   "offer": "브리사 LED 작업등 충전식 자석 휴대용 COB 후레쉬 자동차 정비 SP-WF01 * 1개(구매수량)",
+   "type": "배송형",
+   "deadline": "2026-12-23",
+   "url": "https://www.reviewplace.co.kr/pr/?id=327369",
+   "applicants": 91,
+   "capacity": 10,
+   "kind": "체험단",
+   "category": "IT·가전",
+   "id": "브리사led작업등충전식자석휴대용cob후레쉬자동차정비spwf01-리뷰플레이스",
    "dday": 2,
    "status": "모집중"
   },
@@ -250,12 +281,12 @@
    "type": "배송형",
    "deadline": "2026-12-23",
    "url": "https://www.reviewplace.co.kr/pr/?id=327461",
-   "applicants": 10,
+   "applicants": 11,
    "capacity": 3,
    "kind": "체험단",
    "category": "IT·가전",
    "id": "바이피갤럭시워치충전기케이블세트1개민트1개구매수량-리뷰플레이스",
-   "dday": 3,
+   "dday": 2,
    "status": "모집중"
   },
   {
@@ -265,12 +296,12 @@
    "type": "배송형",
    "deadline": "2026-12-23",
    "url": "https://www.reviewplace.co.kr/pr/?id=327462",
-   "applicants": 12,
+   "applicants": 14,
    "capacity": 4,
    "kind": "체험단",
    "category": "IT·가전",
    "id": "바이피갤럭시워치충전기케이블세트1개퍼플1개구매수량-리뷰플레이스",
-   "dday": 3,
+   "dday": 2,
    "status": "모집중"
   },
   {
@@ -280,12 +311,12 @@
    "type": "배송형",
    "deadline": "2026-12-23",
    "url": "https://www.reviewplace.co.kr/pr/?id=327434",
-   "applicants": 186,
+   "applicants": 209,
    "capacity": 5,
    "kind": "체험단",
    "category": "생활용품",
    "id": "르토우더코어40수210g페이스타월gift1p색상랜덤-리뷰플레이스",
-   "dday": 3,
+   "dday": 2,
    "status": "모집중"
   },
   {
@@ -296,12 +327,12 @@
    "type": "배송형",
    "deadline": "2026-12-24",
    "url": "https://www.assaview.co.kr/campaign.php?cp_id=1797399456572",
-   "applicants": 308,
+   "applicants": 341,
    "capacity": 10,
    "kind": "체험단",
    "category": "생활용품",
    "id": "20100원상당실내용방향제젤gel화이트머스크-아싸뷰",
-   "dday": 4,
+   "dday": 3,
    "status": "모집중"
   },
   {
@@ -312,12 +343,12 @@
    "type": "배송형",
    "deadline": "2026-12-24",
    "url": "https://www.assaview.co.kr/campaign.php?cp_id=1797473476310",
-   "applicants": 73,
+   "applicants": 81,
    "capacity": 1,
    "kind": "체험단",
    "category": "생활용품",
    "id": "99000원상당컬러랜덤배송-아싸뷰",
-   "dday": 4,
+   "dday": 3,
    "status": "모집중"
   },
   {
@@ -328,12 +359,12 @@
    "type": "배송형",
    "deadline": "2026-12-25",
    "url": "https://www.assaview.co.kr/campaign.php?cp_id=1797577521442",
-   "applicants": 18,
+   "applicants": 28,
    "capacity": 2,
    "kind": "체험단",
    "category": "IT·가전",
    "id": "22900원상당퐁도프라임톡초슬림양면맥세이프그립스탠드-아싸뷰",
-   "dday": 5,
+   "dday": 4,
    "status": "모집중"
   },
   {
@@ -344,12 +375,12 @@
    "type": "구매형",
    "deadline": "2026-12-25",
    "url": "https://www.assaview.co.kr/campaign.php?cp_id=1797559278774",
-   "applicants": 25,
+   "applicants": 44,
    "capacity": 10,
    "kind": "체험단",
    "category": "생활용품",
    "id": "아이보리대형1개입배송비포함17420원-아싸뷰",
-   "dday": 5,
+   "dday": 4,
    "status": "모집중"
   },
   {
@@ -360,12 +391,12 @@
    "place": "쿡가드",
    "deadline": "2026-12-25",
    "url": "https://modan.kr/campaigns/3506",
-   "applicants": 10,
+   "applicants": 15,
    "capacity": 10,
    "kind": "체험단",
    "category": "IT·가전",
    "id": "1만원상당쿡가드인덕션틈새막이테이프6m본품1개배송비포함무료-모두의체험단",
-   "dday": 5,
+   "dday": 4,
    "status": "모집중"
   },
   {
@@ -375,11 +406,56 @@
    "type": "배송형",
    "deadline": "2026-12-27",
    "url": "https://www.reviewplace.co.kr/pr/?id=327668",
-   "applicants": 108,
+   "applicants": 120,
    "capacity": 10,
    "kind": "체험단",
    "category": "생활용품",
    "id": "미모메모다이아와이드칫솔충치잇몸전용미세모12개-리뷰플레이스",
+   "dday": 6,
+   "status": "모집중"
+  },
+  {
+   "source": "리뷰플레이스",
+   "title": "[블로그+릴스/멀티리뷰] 아이룸 자동먼지비움 타워형 무선청소기 X9S",
+   "offer": "아이룸 차이슨 자동먼지비움 타워형 무선청소기 X9S 1대",
+   "type": "배송형",
+   "deadline": "2026-12-27",
+   "url": "https://www.reviewplace.co.kr/pr/?id=327974",
+   "applicants": 137,
+   "capacity": 5,
+   "kind": "체험단",
+   "category": "IT·가전",
+   "id": "아이룸차이슨자동먼지비움타워형무선청소기x9s1대-리뷰플레이스",
+   "dday": 6,
+   "status": "모집중"
+  },
+  {
+   "source": "리뷰플레이스",
+   "title": "[블로그] 리헤븐 집들이·신혼 선물 추천, 하트 자수 수건 핸드타월 선물세트",
+   "offer": "리헤븐 하트 자수 수건 핸드타월 선물세트 (핸드타월 디자인_카멜리아)*1ea",
+   "type": "배송형",
+   "deadline": "2026-12-27",
+   "url": "https://www.reviewplace.co.kr/pr/?id=328004",
+   "applicants": 28,
+   "capacity": 10,
+   "kind": "체험단",
+   "category": "생활용품",
+   "id": "리헤븐하트자수수건핸드타월선물세트핸드타월디자인카멜리아1ea-리뷰플레이스",
+   "dday": 6,
+   "status": "모집중"
+  },
+  {
+   "source": "리뷰플레이스",
+   "title": "[N인플루언서] 초소형 인쇄 전용 프린터 엡손L1310",
+   "offer": "초소형 인쇄 전용 프린터 엡손L1310 1대",
+   "type": "배송형",
+   "deadline": "2026-12-28",
+   "url": "https://www.reviewplace.co.kr/pr/?id=311554",
+   "applicants": 10,
+   "capacity": 2,
+   "kind": "체험단",
+   "category": "IT·가전",
+   "id": "초소형인쇄전용프린터엡손l13101대-리뷰플레이스",
    "dday": 7,
    "status": "모집중"
   },
@@ -390,12 +466,12 @@
    "type": "배송형",
    "deadline": "2026-12-28",
    "url": "https://www.reviewplace.co.kr/pr/?id=327142",
-   "applicants": 373,
+   "applicants": 420,
    "capacity": 10,
    "kind": "체험단",
    "category": "생활용품",
    "id": "6만원상당파크론볼륨주방매트세트소형대형디자인레몬티루시아-리뷰플레이스",
-   "dday": 8,
+   "dday": 7,
    "status": "모집중"
   },
   {
@@ -405,12 +481,12 @@
    "type": "배송형",
    "deadline": "2026-12-28",
    "url": "https://www.reviewplace.co.kr/pr/?id=327943",
-   "applicants": 2,
+   "applicants": 4,
    "capacity": 20,
    "kind": "체험단",
    "category": "IT·가전",
    "id": "일본데이터esim이용권1만원페이백금액이1만원인캠페인입니다-리뷰플레이스",
-   "dday": 8,
+   "dday": 7,
    "status": "모집중"
   },
   {
@@ -420,12 +496,12 @@
    "type": "배송형",
    "deadline": "2026-12-28",
    "url": "https://www.reviewplace.co.kr/pr/?id=327865",
-   "applicants": 156,
+   "applicants": 201,
    "capacity": 10,
    "kind": "체험단",
    "category": "IT·가전",
    "id": "크로셀cflipretro접이식블루투스키보드1개-리뷰플레이스",
-   "dday": 8,
+   "dday": 7,
    "status": "모집중"
   },
   {
@@ -435,12 +511,28 @@
    "type": "배송형",
    "deadline": "2026-12-28",
    "url": "https://www.reviewplace.co.kr/pr/?id=327936",
-   "applicants": 38,
+   "applicants": 55,
    "capacity": 5,
    "kind": "체험단",
    "category": "IT·가전",
    "id": "쿠치니토마그넷인덕션가드화이트small4장1세트1개구매수량-리뷰플레이스",
-   "dday": 8,
+   "dday": 7,
+   "status": "모집중"
+  },
+  {
+   "source": "아싸뷰",
+   "cat_hint": "IT·가전",
+   "title": "쿼크브릭 더블락 캐리어벨트 밴딩 스트랩 러기지 밴드 수하물 표시",
+   "offer": "옐로우 [배송비 포함 9,800원]",
+   "type": "구매형",
+   "deadline": "2026-12-28",
+   "url": "https://www.assaview.co.kr/campaign.php?cp_id=1796693551122",
+   "applicants": 7,
+   "capacity": 3,
+   "kind": "체험단",
+   "category": "생활용품",
+   "id": "옐로우배송비포함9800원-아싸뷰",
+   "dday": 7,
    "status": "모집중"
   },
   {
@@ -451,12 +543,12 @@
    "place": "재택",
    "deadline": "2026-12-31",
    "url": "https://www.reviewnote.co.kr/campaigns/1576375",
-   "applicants": 10508,
+   "applicants": 10730,
    "capacity": 1,
    "kind": "체험단",
    "category": "IT·가전",
    "id": "돌체구스토지니오s캡슐커피머신스타벅스앳홈팩색상랜덤133030-리뷰노트",
-   "dday": 11,
+   "dday": 10,
    "status": "모집중"
   },
   {
@@ -477,7 +569,7 @@
    "docid": "20260528005400113226",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 11,
+   "dday": 10,
    "status": "모집중",
    "id": "yth-20260528005400113226"
   },
@@ -499,7 +591,7 @@
    "docid": "20260415005400112751",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 11,
+   "dday": 10,
    "status": "모집중",
    "id": "yth-20260415005400112751"
   },
@@ -521,7 +613,7 @@
    "docid": "20260408005400212602",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 11,
+   "dday": 10,
    "status": "모집중",
    "id": "yth-20260408005400212602"
   },
@@ -544,7 +636,7 @@
    "docid": "20261112005400214833",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 11,
+   "dday": 10,
    "status": "모집중",
    "id": "yth-20261112005400214833"
   },
@@ -566,7 +658,7 @@
    "docid": "20261123005400214892",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 11,
+   "dday": 10,
    "status": "모집중",
    "id": "yth-20261123005400214892"
   },
@@ -588,7 +680,7 @@
    "docid": "20261111005400214817",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 11,
+   "dday": 10,
    "status": "모집중",
    "id": "yth-20261111005400214817"
   },
@@ -611,7 +703,7 @@
    "docid": "20260504005400213066",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 28,
+   "dday": 27,
    "status": "모집중",
    "id": "yth-20260504005400213066"
   },
@@ -634,7 +726,7 @@
    "docid": "20260430005400212986",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 70,
+   "dday": 69,
    "status": "모집중",
    "id": "yth-20260430005400212986"
   },
@@ -657,7 +749,7 @@
    "docid": "20260504005400213042",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 70,
+   "dday": 69,
    "status": "모집중",
    "id": "yth-20260504005400213042"
   },
