@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-25T11:42:06+09:00",
- "updated_at_kr": "2026-12-25 11:42",
- "generated_date": "2026-12-25",
+ "updated_at": "2026-12-26T11:30:14+09:00",
+ "updated_at_kr": "2026-12-26 11:30",
+ "generated_date": "2026-12-26",
  "profile": {
   "birth_year": 1996,
   "age": 30,
@@ -31,14 +31,14 @@
    "name": "모두의체험단",
    "kind": "체험단",
    "url": "https://modan.kr/campaigns?category=delivery",
-   "count": 17,
+   "count": 15,
    "ok": true
   },
   {
    "name": "리뷰노트",
    "kind": "체험단",
    "url": "https://www.reviewnote.co.kr/campaigns",
-   "count": 5,
+   "count": 3,
    "ok": true
   },
   {
@@ -51,63 +51,15 @@
  ],
  "errors": [],
  "stats": {
-  "total": 64,
-  "체험단": 24,
+  "total": 63,
+  "체험단": 23,
   "지원금": 40,
-  "IT·가전": 13,
+  "IT·가전": 12,
   "생활용품": 11,
-  "dday3": 9,
-  "filtered_out": 119
+  "dday3": 14,
+  "filtered_out": 116
  },
  "items": [
-  {
-   "source": "아싸뷰",
-   "cat_hint": "IT·가전",
-   "title": "[인스타 릴스] 맥세이프 그립톡",
-   "offer": "[22,900원 상당] 퐁도 프라임 톡 초슬림 양면 맥세이프 그립 스탠드",
-   "type": "배송형",
-   "deadline": "2026-12-25",
-   "url": "https://www.assaview.co.kr/campaign.php?cp_id=1797577521442",
-   "applicants": 45,
-   "capacity": 5,
-   "kind": "체험단",
-   "category": "IT·가전",
-   "id": "22900원상당퐁도프라임톡초슬림양면맥세이프그립스탠드-아싸뷰",
-   "dday": 0,
-   "status": "오늘 마감"
-  },
-  {
-   "source": "아싸뷰",
-   "cat_hint": "IT·가전",
-   "title": "모리보 패딩 아우터 압축 파우치 옷걸이형 아이보리 겨울옷 압축팩, 1개, 1개입",
-   "offer": "아이보리 대형 1개입 [배송비 포함 17,420원]",
-   "type": "구매형",
-   "deadline": "2026-12-25",
-   "url": "https://www.assaview.co.kr/campaign.php?cp_id=1797559278774",
-   "applicants": 92,
-   "capacity": 10,
-   "kind": "체험단",
-   "category": "생활용품",
-   "id": "아이보리대형1개입배송비포함17420원-아싸뷰",
-   "dday": 0,
-   "status": "오늘 마감"
-  },
-  {
-   "source": "모두의체험단",
-   "title": "쿡가드 인덕션 틈새막이 테이프 체험단",
-   "offer": "1만원 상당 · 쿡가드 인덕션 틈새막이 테이프 6m 본품 1개 (배송비 포함 무료)",
-   "type": "배송형",
-   "place": "쿡가드",
-   "deadline": "2026-12-25",
-   "url": "https://modan.kr/campaigns/3506",
-   "applicants": 25,
-   "capacity": 10,
-   "kind": "체험단",
-   "category": "IT·가전",
-   "id": "1만원상당쿡가드인덕션틈새막이테이프6m본품1개배송비포함무료-모두의체험단",
-   "dday": 0,
-   "status": "오늘 마감"
-  },
   {
    "source": "리뷰플레이스",
    "title": "[N인플루언서] 초소형 인쇄 전용 프린터 엡손L1310",
@@ -115,12 +67,12 @@
    "type": "배송형",
    "deadline": "2026-12-28",
    "url": "https://www.reviewplace.co.kr/pr/?id=311554",
-   "applicants": 59,
+   "applicants": 65,
    "capacity": 2,
    "kind": "체험단",
    "category": "IT·가전",
    "id": "초소형인쇄전용프린터엡손l13101대-리뷰플레이스",
-   "dday": 3,
+   "dday": 2,
    "status": "모집중"
   },
   {
@@ -135,7 +87,7 @@
    "kind": "체험단",
    "category": "IT·가전",
    "id": "일본데이터esim이용권1만원페이백금액이1만원인캠페인입니다-리뷰플레이스",
-   "dday": 3,
+   "dday": 2,
    "status": "모집중"
   },
   {
@@ -145,12 +97,12 @@
    "type": "배송형",
    "deadline": "2026-12-28",
    "url": "https://www.reviewplace.co.kr/pr/?id=328202",
-   "applicants": 69,
+   "applicants": 73,
    "capacity": 5,
    "kind": "체험단",
    "category": "IT·가전",
    "id": "에스쿠라스냅롤카메라1개스티커1개-리뷰플레이스",
-   "dday": 3,
+   "dday": 2,
    "status": "모집중"
   },
   {
@@ -160,12 +112,12 @@
    "type": "배송형",
    "deadline": "2026-12-28",
    "url": "https://www.reviewplace.co.kr/pr/?id=327865",
-   "applicants": 299,
+   "applicants": 304,
    "capacity": 10,
    "kind": "체험단",
    "category": "IT·가전",
    "id": "크로셀cflipretro접이식블루투스키보드1개-리뷰플레이스",
-   "dday": 3,
+   "dday": 2,
    "status": "모집중"
   },
   {
@@ -176,12 +128,12 @@
    "type": "배송형",
    "deadline": "2026-12-28",
    "url": "https://www.assaview.co.kr/campaign.php?cp_id=1795503381035",
-   "applicants": 11,
+   "applicants": 20,
    "capacity": 5,
    "kind": "체험단",
    "category": "생활용품",
    "id": "비아임오픈노트-아싸뷰",
-   "dday": 3,
+   "dday": 2,
    "status": "모집중"
   },
   {
@@ -197,7 +149,7 @@
    "kind": "체험단",
    "category": "IT·가전",
    "id": "짱구는못말려삼성갤럭시테마-아싸뷰",
-   "dday": 3,
+   "dday": 2,
    "status": "모집중"
   },
   {
@@ -207,12 +159,12 @@
    "type": "배송형",
    "deadline": "2026-12-29",
    "url": "https://www.reviewplace.co.kr/pr/?id=328668",
-   "applicants": 327,
+   "applicants": 371,
    "capacity": 10,
    "kind": "체험단",
    "category": "생활용품",
    "id": "쿨티아토탈케어치약130g1개-리뷰플레이스",
-   "dday": 4,
+   "dday": 3,
    "status": "모집중"
   },
   {
@@ -222,12 +174,12 @@
    "type": "배송형",
    "deadline": "2026-12-29",
    "url": "https://www.reviewplace.co.kr/pr/?id=326019",
-   "applicants": 65,
+   "applicants": 71,
    "capacity": 5,
    "kind": "체험단",
    "category": "IT·가전",
    "id": "바이피슬림맥세이프보조배터리퍼플1개구매수량-리뷰플레이스",
-   "dday": 4,
+   "dday": 3,
    "status": "모집중"
   },
   {
@@ -237,12 +189,12 @@
    "type": "배송형",
    "deadline": "2026-12-29",
    "url": "https://www.reviewplace.co.kr/pr/?id=328671",
-   "applicants": 35,
+   "applicants": 40,
    "capacity": 10,
    "kind": "체험단",
    "category": "생활용품",
    "id": "쿨티아토탈케어치약130g2개리뷰플레이스20000p-리뷰플레이스",
-   "dday": 4,
+   "dday": 3,
    "status": "모집중"
   },
   {
@@ -252,12 +204,12 @@
    "type": "배송형",
    "deadline": "2026-12-29",
    "url": "https://www.reviewplace.co.kr/pr/?id=328129",
-   "applicants": 40,
+   "applicants": 56,
    "capacity": 10,
    "kind": "체험단",
    "category": "IT·가전",
    "id": "드발리문어마사지기전옵션3개디자인랜덤배송-리뷰플레이스",
-   "dday": 4,
+   "dday": 3,
    "status": "모집중"
   },
   {
@@ -267,12 +219,12 @@
    "type": "배송형",
    "deadline": "2026-12-29",
    "url": "https://www.reviewplace.co.kr/pr/?id=328721",
-   "applicants": 102,
+   "applicants": 109,
    "capacity": 10,
    "kind": "체험단",
    "category": "생활용품",
    "id": "클라리스트강력수압필터샤워기단품1개-리뷰플레이스",
-   "dday": 4,
+   "dday": 3,
    "status": "모집중"
   },
   {
@@ -288,7 +240,7 @@
    "kind": "체험단",
    "category": "생활용품",
    "id": "20세트배송비포함4890원-아싸뷰",
-   "dday": 4,
+   "dday": 3,
    "status": "모집중"
   },
   {
@@ -299,12 +251,12 @@
    "type": "구매형",
    "deadline": "2026-12-29",
    "url": "https://www.assaview.co.kr/campaign.php?cp_id=1796104119039",
-   "applicants": 129,
+   "applicants": 132,
    "capacity": 3,
    "kind": "체험단",
    "category": "생활용품",
    "id": "에코샤워기본품배송비포함19800원-아싸뷰",
-   "dday": 4,
+   "dday": 3,
    "status": "모집중"
   },
   {
@@ -314,12 +266,12 @@
    "type": "배송형",
    "deadline": "2026-12-30",
    "url": "https://www.reviewplace.co.kr/pr/?id=328633",
-   "applicants": 397,
+   "applicants": 446,
    "capacity": 100,
    "kind": "체험단",
    "category": "생활용품",
    "id": "키와세모치약1개-리뷰플레이스",
-   "dday": 5,
+   "dday": 4,
    "status": "모집중"
   },
   {
@@ -330,12 +282,12 @@
    "place": "재택",
    "deadline": "2026-12-31",
    "url": "https://www.reviewnote.co.kr/campaigns/1576375",
-   "applicants": 11610,
+   "applicants": 11742,
    "capacity": 1,
    "kind": "체험단",
    "category": "IT·가전",
    "id": "돌체구스토지니오s캡슐커피머신스타벅스앳홈팩색상랜덤133030-리뷰노트",
-   "dday": 6,
+   "dday": 5,
    "status": "모집중"
   },
   {
@@ -346,11 +298,43 @@
    "type": "구매형",
    "deadline": "2026-12-31",
    "url": "https://www.assaview.co.kr/campaign.php?cp_id=1792027573",
-   "applicants": 118,
+   "applicants": 116,
    "capacity": 2,
    "kind": "체험단",
    "category": "생활용품",
    "id": "원터치시그니처본품배송비포함24800원-아싸뷰",
+   "dday": 5,
+   "status": "모집중"
+  },
+  {
+   "source": "아싸뷰",
+   "cat_hint": "IT·가전",
+   "title": "[인스타 릴스] 맥세이프 그립톡",
+   "offer": "[22,900원 상당] 퐁도 프라임 톡 초슬림 양면 맥세이프 그립 스탠드",
+   "type": "배송형",
+   "deadline": "2027-01-01",
+   "url": "https://www.assaview.co.kr/campaign.php?cp_id=1797577521442",
+   "applicants": 53,
+   "capacity": 5,
+   "kind": "체험단",
+   "category": "IT·가전",
+   "id": "22900원상당퐁도프라임톡초슬림양면맥세이프그립스탠드-아싸뷰",
+   "dday": 6,
+   "status": "모집중"
+  },
+  {
+   "source": "아싸뷰",
+   "cat_hint": "IT·가전",
+   "title": "모리보 패딩 아우터 압축 파우치 옷걸이형 아이보리 겨울옷 압축팩, 1개, 1개입",
+   "offer": "아이보리 대형 1개입 [배송비 포함 17,420원]",
+   "type": "구매형",
+   "deadline": "2027-01-01",
+   "url": "https://www.assaview.co.kr/campaign.php?cp_id=1797559278774",
+   "applicants": 97,
+   "capacity": 10,
+   "kind": "체험단",
+   "category": "생활용품",
+   "id": "아이보리대형1개입배송비포함17420원-아싸뷰",
    "dday": 6,
    "status": "모집중"
   },
@@ -361,12 +345,12 @@
    "type": "배송형",
    "deadline": "2027-01-03",
    "url": "https://www.reviewplace.co.kr/pr/?id=328804",
-   "applicants": 179,
+   "applicants": 224,
    "capacity": 5,
    "kind": "체험단",
    "category": "생활용품",
    "id": "까사블랑차량용디퓨저100ml1개캠페인안내참고-리뷰플레이스",
-   "dday": 9,
+   "dday": 8,
    "status": "모집중"
   },
   {
@@ -376,12 +360,12 @@
    "type": "배송형",
    "deadline": "2027-01-03",
    "url": "https://www.reviewplace.co.kr/pr/?id=328764",
-   "applicants": 570,
+   "applicants": 723,
    "capacity": 5,
    "kind": "체험단",
    "category": "IT·가전",
    "id": "브라더블루투스라벨프린터ptd460bt1대랜덤라벨테이프1개-리뷰플레이스",
-   "dday": 9,
+   "dday": 8,
    "status": "모집중"
   },
   {
@@ -391,12 +375,12 @@
    "type": "배송형",
    "deadline": "2027-01-03",
    "url": "https://www.reviewplace.co.kr/pr/?id=328771",
-   "applicants": 445,
+   "applicants": 547,
    "capacity": 5,
    "kind": "체험단",
    "category": "IT·가전",
    "id": "브라더흑백레이저프린터hll2400d1대-리뷰플레이스",
-   "dday": 9,
+   "dday": 8,
    "status": "모집중"
   },
   {
@@ -406,12 +390,12 @@
    "type": "배송형",
    "deadline": "2027-01-03",
    "url": "https://www.reviewplace.co.kr/pr/?id=328814",
-   "applicants": 59,
+   "applicants": 83,
    "capacity": 5,
    "kind": "체험단",
    "category": "IT·가전",
    "id": "엘디엘마운트서랍식모니터받침대블랙aplst480b1개-리뷰플레이스",
-   "dday": 9,
+   "dday": 8,
    "status": "모집중"
   },
   {
@@ -421,12 +405,12 @@
    "type": "배송형",
    "deadline": "2027-01-04",
    "url": "https://www.reviewplace.co.kr/pr/?id=328866",
-   "applicants": 62,
+   "applicants": 99,
    "capacity": 8,
    "kind": "체험단",
    "category": "생활용품",
    "id": "글리터책가방2종세트1개구매수량-리뷰플레이스",
-   "dday": 10,
+   "dday": 9,
    "status": "모집중"
   },
   {
@@ -447,7 +431,7 @@
    "docid": "20261224005400215051",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 4,
+   "dday": 3,
    "status": "마감임박",
    "id": "yth-20261224005400215051"
   },
@@ -469,7 +453,7 @@
    "docid": "20260528005400113226",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20260528005400113226"
   },
@@ -491,7 +475,7 @@
    "docid": "20260415005400112751",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20260415005400112751"
   },
@@ -513,7 +497,7 @@
    "docid": "20261224005400215092",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20261224005400215092"
   },
@@ -535,7 +519,7 @@
    "docid": "20261224005400215088",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20261224005400215088"
   },
@@ -557,7 +541,7 @@
    "docid": "20261224005400215087",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20261224005400215087"
   },
@@ -579,7 +563,7 @@
    "docid": "20260408005400212602",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20260408005400212602"
   },
@@ -601,7 +585,7 @@
    "docid": "20261223005400214976",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20261223005400214976"
   },
@@ -623,7 +607,7 @@
    "docid": "20261223005400214985",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20261223005400214985"
   },
@@ -645,7 +629,7 @@
    "docid": "20261224005400214997",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20261224005400214997"
   },
@@ -667,7 +651,7 @@
    "docid": "20261223005400214970",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20261223005400214970"
   },
@@ -689,7 +673,7 @@
    "docid": "20261224005400214995",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20261224005400214995"
   },
@@ -711,7 +695,7 @@
    "docid": "20261224005400215001",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20261224005400215001"
   },
@@ -733,7 +717,7 @@
    "docid": "20261223005400214990",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20261223005400214990"
   },
@@ -755,7 +739,7 @@
    "docid": "20261224005400214996",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20261224005400214996"
   },
@@ -777,7 +761,7 @@
    "docid": "20261223005400214993",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20261223005400214993"
   },
@@ -799,7 +783,7 @@
    "docid": "20261223005400214989",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20261223005400214989"
   },
@@ -821,7 +805,7 @@
    "docid": "20261223005400214986",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20261223005400214986"
   },
@@ -843,7 +827,7 @@
    "docid": "20261223005400214994",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20261223005400214994"
   },
@@ -865,7 +849,7 @@
    "docid": "20261224005400214999",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20261224005400214999"
   },
@@ -887,7 +871,7 @@
    "docid": "20261223005400214987",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20261223005400214987"
   },
@@ -909,7 +893,7 @@
    "docid": "20261224005400215009",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20261224005400215009"
   },
@@ -931,7 +915,7 @@
    "docid": "20261224005400215010",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 6,
+   "dday": 5,
    "status": "마감임박",
    "id": "yth-20261224005400215010"
   },
@@ -954,7 +938,7 @@
    "docid": "20260504005400213066",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 23,
+   "dday": 22,
    "status": "모집중",
    "id": "yth-20260504005400213066"
   },
@@ -977,7 +961,7 @@
    "docid": "20260430005400212986",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 65,
+   "dday": 64,
    "status": "모집중",
    "id": "yth-20260430005400212986"
   },
@@ -1000,7 +984,7 @@
    "docid": "20260504005400213042",
    "kind": "지원금",
    "category": "청년·지원금",
-   "dday": 65,
+   "dday": 64,
    "status": "모집중",
    "id": "yth-20260504005400213042"
   },
